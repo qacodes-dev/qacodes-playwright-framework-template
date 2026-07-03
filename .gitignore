@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Environment (never commit real secrets)
+.env
+.env.*.local
+
+# Playwright / test artifacts
+test-results/
+playwright-report/
+playwright/.cache/
+blob-report/
+
+# Allure
+allure-results/
+allure-report/
+.allure/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
