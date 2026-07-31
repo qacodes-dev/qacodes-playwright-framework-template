@@ -21,11 +21,11 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@playwright/test": "^1.49.1",
-    "@types/node": "^22.10.2",
+    "@playwright/test": "^1.62.0",
+    "@types/node": "^26.1.2",
     "allure-commandline": "^2.32.0",
-    "allure-playwright": "^2.15.1",
-    "dotenv": "^16.4.7",
-    "typescript": "^5.7.2"
+    "allure-playwright": "^3.10.2",
+    "dotenv": "^17.4.2",
+    "typescript": "^7.0.2"
   }
 }
